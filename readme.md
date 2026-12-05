@@ -107,11 +107,6 @@ All images are pooled, then split with stratification so every class appears in 
 | Validation | 15% | Early stopping and model selection |
 | Test | 15% | Final evaluation, used once |
 
-| Split | Images |
-|---|---:|
-| Training | `<add>` |
-| Validation | `<add>` |
-| Test | `<add>` |
 
 ---
 
@@ -176,9 +171,6 @@ Waste categories rarely have equal numbers of images, and accuracy alone can hid
 - Rarer classes receive larger weights in the loss function.
 - **Macro-F1** and per-class recall are used as the main metrics.
 
-| Class | Images | Class weight |
-|---|---:|---:|
-| `<class>` | `<add>` | `<add>` |
 
 ---
 
@@ -297,59 +289,6 @@ Recyclability depends on local recycling programs, contamination, and item condi
 - Testing on the author's own phone photos
 
 ---
-
-## Results
-
-> Fill in these tables with your own measured results. Do not report numbers you did not measure.
-
-### Material-level performance (test set)
-
-| Metric | Value |
-|---|---:|
-| Test accuracy | `<add>` |
-| Macro-F1 | `<add>` |
-| Test loss | `<add>` |
-
-### Training stages
-
-| Stage | Validation accuracy | Validation loss |
-|---|---:|---:|
-| Feature extraction | `<add>` | `<add>` |
-| Fine-tuning | `<add>` | `<add>` |
-
-### Per-class results
-
-| Class | Precision | Recall | F1-score | Support |
-|---|---:|---:|---:|---:|
-| Cardboard | `<add>` | `<add>` | `<add>` | `<add>` |
-| Food Organics | `<add>` | `<add>` | `<add>` | `<add>` |
-| Glass | `<add>` | `<add>` | `<add>` | `<add>` |
-| Metal | `<add>` | `<add>` | `<add>` | `<add>` |
-| Miscellaneous Trash | `<add>` | `<add>` | `<add>` | `<add>` |
-| Paper | `<add>` | `<add>` | `<add>` | `<add>` |
-| Plastic | `<add>` | `<add>` | `<add>` | `<add>` |
-| Textile Trash | `<add>` | `<add>` | `<add>` | `<add>` |
-| Vegetation | `<add>` | `<add>` | `<add>` | `<add>` |
-
-### Recyclable decision (test set)
-
-| Metric | Recyclable | Non-recyclable |
-|---|---:|---:|
-| Precision | `<add>` | `<add>` |
-| Recall | `<add>` | `<add>` |
-| F1-score | `<add>` | `<add>` |
-
-Non-recyclable items wrongly predicted as recyclable: `<add>`
-
-### Visual results
-
-Add your own images here:
-
-- Learning curves (loss and accuracy, with the fine-tuning start marked)
-- Material confusion matrix
-- Recyclable decision confusion matrix
-- Examples of misclassified images
-- Screenshot of the Gradio demo
 
 ### Error analysis
 
